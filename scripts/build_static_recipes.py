@@ -33,6 +33,105 @@ RECIPE_TIMES = {
 }
 
 POST_OVERRIDES = {
+    "gamjatang": {
+        "title": "Gamjatang Recipe: Korean Pork Bone Stew",
+        "seo_title": "Gamjatang Recipe: Korean Pork Bone Stew | KFOOD Journal",
+        "lastmod": "2026-12-08",
+        "excerpt": "Gamjatang with pork spine, potatoes, and napa cabbage. Find the ingredients and stovetop steps for this spicy Korean pork bone stew.",
+        "content": """
+<p class="wp-block-paragraph">Gamjatang is a spicy Korean pork bone stew with potatoes and greens. This version starts with pork spine and adds napa cabbage and a seasoning paste made with gochugaru and gochujang. <a href="#ingredients">See the ingredients</a> or <a href="#cooking-method">jump to the stovetop steps</a>.</p>
+<h2 class="wp-block-heading">Before You Start</h2>
+<p class="wp-block-paragraph">The amounts and approximate timings below are inherited from the existing recipe. No owner cooking log was supplied, so the yield, timings, and preparation method have not been independently verified. This page covers the existing stovetop sequence only.</p>
+<h2 class="wp-block-heading" id="ingredients">Ingredients</h2>
+<ul class="wp-block-list">
+<li>3-4 lbs pork spine (cut into 2-3 inch pieces)</li>
+
+
+
+<li>4-5 medium potatoes, peeled and quartered</li>
+
+
+
+<li>1/2 head napa cabbage, cut into large pieces</li>
+
+
+
+<li>1 onion, quartered</li>
+
+
+
+<li>6 cloves garlic, minced</li>
+
+
+
+<li>2-inch piece ginger, sliced</li>
+
+
+
+<li>4-5 dried shiitake mushrooms</li>
+
+
+
+<li>2 green onions, chopped</li>
+</ul>
+<ul class="wp-block-list">
+<li>3 tablespoons gochugaru (Korean red pepper flakes)</li>
+
+
+
+<li>2 tablespoons gochujang (Korean chili paste)</li>
+
+
+
+<li>2 tablespoons soy sauce</li>
+
+
+
+<li>1 tablespoon fish sauce</li>
+
+
+
+<li>1 tablespoon sesame oil</li>
+
+
+
+<li>1 teaspoon black pepper</li>
+
+
+
+<li>Salt to taste</li>
+</ul>
+<ul class="wp-block-list">
+<li>2 tablespoons ground perilla seeds (들깨가루)</li>
+
+
+
+<li>1 bunch Korean crown daisy (쑥갓)</li>
+
+
+
+<li>2 bay leaves</li>
+
+
+
+<li>10-12 cups water</li>
+</ul>
+<h2 class="wp-block-heading" id="cooking-method">Cooking Method</h2>
+<ol class="wp-block-list">
+<li id="recipe-step-1"><strong>Prepare the bones:</strong> Soak pork spine pieces in cold water in the refrigerator for 2–3 hours, changing the water 2–3 times. Place the bones in a large pot, cover with water, bring to a boil, and boil for 15–20 minutes. Drain and clean the bones under cold water.</li>
+<li id="recipe-step-2"><strong>Simmer the broth:</strong> Place the cleaned bones in a large pot. Add the onion, half the garlic, ginger, bay leaves, and dried shiitake mushrooms. Cover with 10–12 cups fresh water. Bring to a boil, then reduce to a gentle simmer for 2–3 hours until the meat is tender. Skim off foam during the first hour.</li>
+<li id="recipe-step-3"><strong>Mix the seasoning:</strong> While the bones simmer, mix the gochugaru, gochujang, remaining garlic, soy sauce, fish sauce, and sesame oil. Add the perilla ingredient listed above and mix into a paste.</li>
+<li id="recipe-step-4"><strong>Add the vegetables:</strong> Add the potatoes to the simmering broth and cook for 15 minutes. Stir in the seasoning paste. Add the napa cabbage and simmer for another 10 minutes. Add the Korean crown daisy in the last 2–3 minutes. Season with salt and black pepper to taste.</li>
+<li id="recipe-step-5"><strong>Serve:</strong> Serve in deep bowls, garnish with chopped green onions, and accompany with steamed rice and banchan.</li>
+</ol>
+<h2 class="wp-block-heading">Recipe Limits</h2>
+<p class="wp-block-paragraph">This recipe needs advance preparation and a long simmer. The existing method adds potatoes before cabbage and finishes with crown daisy; the times are approximate, not a tested schedule. Pressure-cooker and slow-cooker timings are not provided because no verified appliance instructions accompany this recipe. No tasting result, nutrition figures, or health benefits are claimed.</p>
+<h2 class="wp-block-heading">Plan the Meal</h2>
+<p class="wp-block-paragraph">For pantry planning, see the <a href="/korean-cooking-for-beginners/">Korean cooking guide for beginners</a>. Compare the methods for <a href="/galbitang/">galbitang, Korean beef rib soup</a>, and <a href="/yukgaejang/">yukgaejang, spicy Korean beef soup</a>.</p>
+<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="541" height="360" src="/assets/post-images/2025/06/Gamjatang-1.png" alt="Gamjatang 1" class="wp-image-296" style="width:730px;height:auto" /></figure>
+<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="541" height="360" src="/assets/post-images/2025/06/Gamjatang-2.png" alt="Gamjatang 2" class="wp-image-297" style="width:730px;height:auto" /></figure>
+<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="600" height="400" src="/assets/post-images/2025/06/Gamjatang-3.png" alt="Gamjatang 3" class="wp-image-298" style="width:730px;height:auto" /></figure>""",
+    },
     "miyeokguk": {
         "title": "Miyeokguk Recipe",
         "seo_title": "Miyeokguk Recipe (Korean Seaweed Soup) | KFOOD Journal",
