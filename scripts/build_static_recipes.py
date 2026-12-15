@@ -280,15 +280,23 @@ POST_OVERRIDES = {
     "sundubu-jjigae": {
         "title": "Sundubu Jjigae Recipe: Korean Soft Tofu Stew",
         "seo_title": "Sundubu Jjigae Recipe: Soft Tofu Stew | KFOOD",
-        "lastmod": "2026-08-18",
+        "lastmod": "2026-12-15",
         "excerpt": (
             "Make sundubu jjigae with soft tofu, gochugaru, shellfish, and optional beef, "
             "with practical heat control, substitutions, and food-safety notes."
         ),
         "replacements": [
             (
+                "<h2 class=\"wp-block-heading\">Ingredients (Serves 2)</h2>",
+                "<h2 class=\"wp-block-heading\" id=\"ingredients\">Ingredients (Serves 2)</h2>",
+            ),
+            (
+                "<h2 class=\"wp-block-heading\">Preparation Method</h2>",
+                "<h2 class=\"wp-block-heading\" id=\"cooking-method\">Preparation Method</h2>",
+            ),
+            (
                 "<p class=\"wp-block-paragraph\">Hello everyone! This is Kfood Journal. Today, we&#8217;re introducing Sundubu-jjigae, a beloved Korean stew that perfectly balances the silky smoothness of soft tofu with the bold spiciness of Korean chili flakes. This comforting dish warms both body and soul, especially during cold winter months.</p>",
-                "<p class=\"wp-block-paragraph\">Sundubu jjigae is a Korean soft-tofu stew built around a seasoned broth, gochugaru, and tender tofu. This version includes shellfish and optional beef; the key decisions are keeping the chili flakes from scorching, adding the tofu late, and seasoning only after the seafood has flavored the broth.</p>",
+                "<p class=\"wp-block-paragraph\">Sundubu jjigae is a spicy Korean stew made with soft tofu. This version uses clams and small mussels, with ground beef as an option. Add the tofu in large pieces near the end so it holds together. See the <a href=\"#ingredients\">ingredient list</a> or jump to the <a href=\"#cooking-method\">stovetop steps</a>.</p>",
             ),
             (
                 "<h2 class=\"wp-block-heading\">The History of Sundubu-jjigae: From Home Kitchens to Global Sensation</h2>",
