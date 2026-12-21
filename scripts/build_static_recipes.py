@@ -277,6 +277,29 @@ POST_OVERRIDES = {
 <p class="wp-block-paragraph">먼저 가진 콩이 마른 콩인지 이미 삶은 콩인지 확인하세요. 그다음 콩국물부터 준비해 차게 두고 면은 먹기 직전에 삶으면 준비 순서를 나누기 쉽습니다. 다른 면 요리는 <a href="/kalguksu-kr/">칼국수 레시피</a>, 한식 준비의 기본은 <a href="/ko/korean-cooking-for-beginners/">한식 입문 안내</a>를 참고하세요.</p>
 """,
     },
+    "gimbab": {
+        "title": "Gimbab Recipe",
+        "seo_title": "Gimbab Recipe (Korean Seaweed Rice Rolls) | KFOOD",
+        "excerpt": (
+            "Make Korean gimbab (gimbap) with sesame-seasoned rice, egg, vegetables and pickled radish. "
+            "See what to buy and how to roll and slice it."
+        ),
+        "lastmod": "2026-12-21",
+        "replacements": [
+            (
+                '<p class="wp-block-paragraph">Hello everyone! Today I&#8217;d like to share the secrets to making delicious gimbab, one of Korea&#8217;s most beloved and versatile foods. While gimbab might seem simple to make, there are several key techniques that can transform your homemade rolls from good to exceptional. Let&#8217;s dive in!</p>',
+                '<p class="wp-block-paragraph">Gimbab, also spelled gimbap, is a Korean seaweed roll filled with seasoned rice. This version uses sesame oil, egg, carrot, cucumber, yellow pickled radish, and ham or fish cake. See the <a href="#ingredients">ingredient list</a> or skip to <a href="#rolling">how to roll and slice the gimbab</a>.</p>',
+            ),
+            (
+                '<h2 class="wp-block-heading">🍚 Basic Ingredients (Serves 4-5)</h2>',
+                '<h2 class="wp-block-heading" id="ingredients">🍚 Basic Ingredients (Serves 4-5)</h2>',
+            ),
+            (
+                '<h2 class="wp-block-heading">👩‍🍳 Rolling the Gimbap</h2>',
+                '<h2 class="wp-block-heading" id="rolling">👩‍🍳 Rolling the Gimbap</h2>',
+            ),
+        ],
+    },
     "sundubu-jjigae": {
         "title": "Sundubu Jjigae Recipe: Korean Soft Tofu Stew",
         "seo_title": "Sundubu Jjigae Recipe: Soft Tofu Stew | KFOOD",
