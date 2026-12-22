@@ -23,16 +23,21 @@
   let hasHalfScroll = false;
   let engagedSent = false;
   let hasElapsed20Seconds = false;
-  const markInteraction = () => { hasInteraction = true; };
   const maybeSendEngagedReader = () => {
     if (engagedSent || !hasElapsed20Seconds || !hasInteraction || !hasHalfScroll || document.visibilityState !== 'visible') return;
     engagedSent = true;
     send('engaged_reader', { engagement_seconds: 20, scroll_depth: 50 });
   };
 
+  const markInteraction = () => {
+    hasInteraction = true;
+    maybeSendEngagedReader();
+  };
+
   ['pointerdown', 'keydown', 'touchstart'].forEach((eventName) => {
     window.addEventListener(eventName, markInteraction, { once: true, passive: true });
   });
+  document.addEventListener('visibilitychange', maybeSendEngagedReader);
 
   window.addEventListener('scroll', () => {
     const scrollable = document.documentElement.scrollHeight - innerHeight;
