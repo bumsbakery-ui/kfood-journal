@@ -964,20 +964,20 @@ POST_OVERRIDES = {
     },
     "godeungeo-gui": {
         "title": "Godeungeo Gui Recipe: Korean Grilled Mackerel with Crispy Skin",
-        "seo_title": "Godeungeo Gui Recipe: Korean Grilled Mackerel | KFOOD",
-        "lastmod": "2026-09-03",
+        "seo_title": "Korean Grilled Mackerel (Godeungeo Gui) | KFOOD",
+        "lastmod": "2026-12-24",
         "excerpt": (
             "Make Korean grilled mackerel with a dry, crisp skin using a grill or skillet, "
             "with clear doneness checks, serving options, and bone-safety notes."
         ),
         "content": """
-<p class="wp-block-paragraph">Godeungeo gui is Korean grilled mackerel seasoned simply with salt. Mackerel is rich and cooks quickly, so the useful decisions are drying the skin, using steady heat, waiting until the fish releases before turning, and checking the thickest part before serving.</p>
+<p class="wp-block-paragraph">Godeungeo gui is Korean grilled mackerel seasoned with salt. You can make it on an outdoor grill or in a heavy skillet. See the <a href="#ingredients">ingredient list</a>, jump to the <a href="#cooking-method">cooking steps</a>, or <a href="#grill-or-skillet">compare the grill and skillet methods</a>.</p>
 
 <p class="wp-block-paragraph"><strong>Bottom line:</strong> Keep the fish cold until preparation, dry it thoroughly, season it lightly, and cook it skin-side down first. A food thermometer in the thickest part should reach 145°F (63°C); without one, check that the flesh is opaque and separates easily with a fork.</p>
 
 <figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="512" height="341" src="/assets/post-images/2025/06/Godeungeo-gui-5.png" alt="Korean grilled mackerel with browned skin" class="wp-image-297" style="width:730px;height:auto" /></figure>
 
-<h2 class="wp-block-heading">Godeungeo Gui Ingredients</h2>
+<h2 class="wp-block-heading" id="ingredients">Godeungeo Gui Ingredients</h2>
 
 <h3 class="wp-block-heading">Fish and Seasoning</h3>
 <ul class="wp-block-list">
@@ -999,7 +999,7 @@ POST_OVERRIDES = {
 <li>Seasoned spinach or another vegetable side</li>
 </ul>
 
-<h2 class="wp-block-heading">Godeungeo Gui Cooking Method</h2>
+<h2 class="wp-block-heading" id="cooking-method">Godeungeo Gui Cooking Method</h2>
 <ol class="wp-block-list">
 <li id="recipe-step-1"><strong>Prepare the fish.</strong> Keep the mackerel refrigerated until needed. Remove any remaining innards or membrane, rinse only if necessary, and pat the surface and cavity very dry. Check the flesh for visible bones.</li>
 <li id="recipe-step-2"><strong>Season lightly.</strong> Sprinkle salt over the skin, flesh, and cavity, with optional black pepper. Let the salt sit briefly while the cooking surface heats, then blot away moisture that appears on the skin.</li>
@@ -1012,7 +1012,7 @@ POST_OVERRIDES = {
 
 <figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="512" height="341" src="/assets/post-images/2025/06/Godeungeo-gui-3.png" alt="Mackerel cooking skin-side down" class="wp-image-298" style="width:730px;height:auto" /></figure>
 
-<h2 class="wp-block-heading">Grill or Skillet?</h2>
+<h2 class="wp-block-heading" id="grill-or-skillet">Grill or Skillet?</h2>
 <ul class="wp-block-list">
 <li><strong>Outdoor grill:</strong> Smoke and dripping fat stay outside, but delicate skin can stick to poorly cleaned grates. Oil the grates and turn only when the fish releases.</li>
 <li><strong>Heavy skillet:</strong> The flat surface makes contact easier to control and works well for fillets. Ventilate the kitchen and avoid crowding the pan.</li>
