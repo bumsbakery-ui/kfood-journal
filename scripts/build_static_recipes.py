@@ -638,8 +638,8 @@ POST_OVERRIDES = {
     },
     "galbitang": {
         "title": "Galbitang Recipe: Clear Korean Short Rib Soup",
-        "seo_title": "Galbitang Recipe: Korean Short Rib Soup | KFOOD Journal",
-        "lastmod": "2026-08-07",
+        "seo_title": "Korean Short Rib Soup Recipe (Galbitang) | KFOOD",
+        "lastmod": "2026-12-28",
         "excerpt": (
             "Make galbitang with tender beef short ribs and a clear Korean broth, "
             "with blanching, low-simmer, seasoning, storage, and serving tips."
@@ -647,7 +647,7 @@ POST_OVERRIDES = {
         "replacements": [
             (
                 "<p class=\"wp-block-paragraph\"><strong>Hey there, soup lovers and rib enthusiasts!</strong> 🍖🍲 Are you tired of choosing between hearty meat dishes and light, nourishing soups? Ready to discover the Korean secret that combines fall-off-the-bone tender ribs with crystal-clear, soul-warming broth? Well, get ready to have your mind completely blown because I&#8217;m about to introduce you to <strong>Galbitang</strong> (갈비탕) &#8211; Korea&#8217;s legendary short rib soup that&#8217;s basically luxury comfort food in a bowl!</p>",
-                "<p class=\"wp-block-paragraph\">Galbitang is a Korean short-rib soup built around tender beef and a clear broth. The useful choices are how to clean the ribs, how gently to simmer the broth, and when to stop cooking based on the meat rather than a fixed time.</p>",
+                '<p class="wp-block-paragraph">Galbitang is Korean beef short rib soup with a clear broth. This recipe walks through blanching the ribs and gently simmering them. Check the <a href="#ingredients">ingredients and optional additions</a> or jump to the <a href="#cooking-method">cooking steps</a>.</p>',
             ),
             (
                 "<p class=\"wp-block-paragraph\">Imagine this: meaty short ribs so tender they practically melt off the bone, swimming in a pristine, golden broth that&#8217;s been simmered to perfection, with glass noodles dancing around like little flavor ninjas. Add some fresh scallions and a sprinkle of garlic, and you&#8217;ve got yourself a bowl that screams &#8220;I love you&#8221; in every language! This isn&#8217;t just soup &#8211; it&#8217;s edible poetry! 🎭✨</p>",
@@ -671,7 +671,7 @@ POST_OVERRIDES = {
             ),
             (
                 "<h2 class=\"wp-block-heading\">Everything You Need for This Liquid Luxury</h2>",
-                "<h2 class=\"wp-block-heading\">Ingredients and Optional Additions</h2>",
+                '<h2 class="wp-block-heading" id="ingredients">Ingredients and Optional Additions</h2>',
             ),
             (
                 "<h3 class=\"wp-block-heading\">The Rib Royalty (Stars of the Show)</h3>",
@@ -707,7 +707,7 @@ POST_OVERRIDES = {
             ),
             (
                 "<h2 class=\"wp-block-heading\">Let&#8217;s Create Some Rib Soup Magic!</h2>",
-                "<h2 class=\"wp-block-heading\">Cooking Method</h2>",
+                '<h2 class="wp-block-heading" id="cooking-method">Cooking Method</h2>',
             ),
             (
                 "<h3 class=\"wp-block-heading\">Step 1: Rib Prep Ritual (The Foundation of Greatness)</h3>",

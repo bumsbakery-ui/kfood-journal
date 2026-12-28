@@ -232,7 +232,7 @@ def main() -> None:
     expected_titles = {
         "dolsot-bibimbap": "Dolsot Bibimbap Recipe: Crispy Rice | KFOOD Journal",
         "yukgaejang": "Yukgaejang Recipe: Spicy Korean Beef Soup | KFOOD Journal",
-        "galbitang": "Galbitang Recipe: Korean Short Rib Soup | KFOOD Journal",
+        "galbitang": "Korean Short Rib Soup Recipe (Galbitang) | KFOOD",
     }
     for slug, title in expected_titles.items():
         value = (ROOT / slug / "index.html").read_text(encoding="utf-8")
