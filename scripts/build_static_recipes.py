@@ -875,20 +875,20 @@ POST_OVERRIDES = {
     },
     "haemultang": {
         "title": "Haemultang Recipe: Spicy Korean Seafood Stew",
-        "seo_title": "Haemultang Recipe: Korean Seafood Stew | KFOOD Journal",
-        "lastmod": "2026-09-01",
+        "seo_title": "Spicy Korean Seafood Stew Recipe (Haemultang) | KFOOD",
+        "lastmod": "2026-12-31",
         "excerpt": (
             "Make haemultang with crab, shrimp, squid, clams, mussels, and fish, "
             "using a practical cooking order and clear seafood-safety checks."
         ),
         "content": """
-<p class="wp-block-paragraph">Haemultang is a spicy Korean stew made with a mixture of seafood, vegetables, gochugaru, and gochujang. This inherited version uses crab, shrimp, squid, clams, mussels, and white fish. The main challenge is not the seasoning; it is preparing the seafood safely and adding each item in an order that avoids overcooking the quick-cooking pieces.</p>
+<p class="wp-block-paragraph">Haemultang is a spicy Korean seafood stew. This recipe uses crab, shrimp, squid, clams, mussels, and white fish in a broth seasoned with gochugaru and gochujang. See the <a href="#ingredients">ingredient list</a> or jump to <a href="#recipe-step-4">when to add each kind of seafood</a>.</p>
 
 <p class="wp-block-paragraph"><strong>Bottom line:</strong> Prepare every ingredient before heating the pot. Start with crab and firm fish, add shellfish and shrimp after the broth returns to a simmer, and add squid near the end. Use temperature and visual doneness checks rather than one fixed time because seafood size, starting temperature, and pot load vary.</p>
 
 <figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="512" height="341" src="/assets/post-images/2025/06/Haemultang-2.png" alt="Spicy Korean haemultang seafood stew" class="wp-image-302" style="width:730px;height:auto" /></figure>
 
-<h2 class="wp-block-heading">Haemultang Ingredients</h2>
+<h2 class="wp-block-heading" id="ingredients">Haemultang Ingredients</h2>
 
 <h3 class="wp-block-heading">Seafood</h3>
 <ul class="wp-block-list">
